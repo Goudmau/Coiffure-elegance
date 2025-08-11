@@ -1,0 +1,299 @@
+/* RESET & BASE */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  background-color: #e6f9ff;
+  color: #01257D;
+  line-height: 1.6;
+}
+
+/* NAVBAR */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: white;
+  padding: 15px 20px;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+.navbar ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 0;
+}
+.navbar a {
+  text-decoration: none;
+  color: #01257D;
+  font-weight: bold;
+  font-size: 18px;
+  position: relative;
+}
+.navbar a::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  height: 3px;
+  width: 0%;
+  background-color: #01257D;
+  transition: width 0.3s ease;
+}
+.navbar a:hover::after {
+  width: 100%;
+}
+
+/* SECTION ACCUEIL / PRÉSENTATION */
+.presentation {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 100px 20px 60px;
+  gap: 40px;
+  flex-wrap: wrap;
+  background-color: #ffffff;
+  max-width: 1000px;
+  margin: 100px auto 60px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+.presentation .texte {
+  max-width: 600px;
+  color: #01257D;
+}
+.presentation .texte h2 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+.presentation .texte p {
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+}
+.presentation .button {
+  background-color: #01257D;
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: background-color 0.3s ease;
+}
+.presentation .button:hover {
+  background-color: #0141a8;
+}
+.presentation .photo {
+  max-width: 300px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* SECTIONS GÉNÉRALES */
+.services-section {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 60px 20px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+.section-title {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #2f2f2f;
+  margin-bottom: 40px;
+  font-weight: 700;
+}
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+.service-card {
+  background-color: #01257D;
+  padding: 25px 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.07);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+.service-card h3 {
+  color: white;
+  margin-bottom: 15px;
+  font-size: 1.4rem;
+}
+.service-card .price {
+  font-weight: 700;
+  color: white;
+  font-size: 1.1rem;
+}
+
+/* FORMULAIRE CONTACT */
+form input, form textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+form button {
+  background-color: #01257D;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+form button:hover {
+  background-color: #0141a8;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #01257D;
+  color: white;
+  font-size: 0.9rem;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .presentation {
+    flex-direction: column;
+    text-align: center;
+  }
+  .presentation .photo {
+    max-width: 80%;
+  }
+  .navbar ul {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+
+.hidden {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.6s ease;
+}
+
+.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* BOUTON DE RÉSERVATION SPÉCIAL */
+.button.reservation {
+  background-color: #ff7f50; /* corail pour attirer l'œil */
+  color: white;
+  padding: 16px 32px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  margin-top: 20px;
+}
+
+.button.reservation:hover {
+  background-color: #ff6333;
+  transform: scale(1.05);
+}
+
+/* === AJOUT POUR BURGER === */
+
+/* Burger style de base (visible uniquement mobile) */
+.burger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 6px;
+  position: fixed; /* fixée pour rester visible */
+  left: 20px;
+  top: 18px;
+  z-index: 1100;
+  width: 25px;
+  height: 22px;
+  justify-content: center;
+  background: white; /* pour être visible sur le fond */
+  padding: 4px;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.burger span {
+  background-color: #01257D;
+  height: 3px;
+  border-radius: 3px;
+  width: 100%;
+  display: block;
+  transition: all 0.3s ease;
+}
+
+/* Animation burger ouvert */
+.burger.open span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.burger.open span:nth-child(2) {
+  opacity: 0;
+}
+
+.burger.open span:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+/* Navbar liste en version mobile */
+.navbar ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 0;
+  transition: max-height 0.3s ease;
+}
+
+/* Sur mobile, on prépare pour basculer en vertical */
+@media (max-width: 768px) {
+  .burger {
+    display: flex;
+  }
+  
+  .navbar ul {
+    flex-direction: column;
+    gap: 20px;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.35s ease;
+    padding-left: 0;
+    margin-top: 60px; /* espace sous la navbar fixe */
+  }
+  
+  .navbar ul.active {
+    max-height: 500px; /* assez grand pour tous les liens */
+  }
+  
+  /* Quand le menu burger est ouvert, on pousse le contenu vers le bas */
+  body.menu-open {
+    padding-top: 160px; /* la hauteur approximative de la navbar + menu déroulé */
+    transition: padding-top 0.3s ease;
+  }
+}

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Page d'accueil</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <div class="burger" id="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul id="nav-links">
+                <li><a href="#Accueil">Accueil</a></li>
+                <li><a href="#Services">Services</a></li>
+                <li><a href="#Horaires">Horaires</a></li>
+                <li><a href="#Réservation">Réservation</a></li>
+                <li><a href="#Contact">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <section class="presentation" id="Accueil">
+        <img src="coiffure.jpg" alt="Photo salon MandySalon" class="photo" />
+        <div class="texte">
+            <h2>Bienvenue chez Studio Élégance</h2>
+            <p>Votre salon de coiffure à l’écoute de vos envies.</p>
+            <p>
+                Des coupes modernes, des soins personnalisés, un accueil chaleureux
+                et professionnel pour révéler votre beauté naturelle.
+            </p>
+            <button class="button">Prendre Rendez-vous</button>
+        </div>
+    </section>
+    <section id="Services" class="services-section">
+        <h2 class="section-title">Nos Services</h2>
+        <div class="cards-container">
+            <div class="service-card">
+                <h3>Coupe homme</h3>
+                <p class="price">20,00 $CA ・ 1 h</p>
+            </div>
+            <div class="service-card">
+                <h3>Coupe enfants</h3>
+                <p class="price">20,00 $CA ・ 1 h</p>
+            </div>
+            <div class="service-card">
+                <h3>Coloration Cheveux Long</h3>
+                <p class="price">65,00 $CA ・ 1 h 45 min</p>
+            </div>
+            <div class="service-card">
+                <h3>Coloration cheveux court</h3>
+                <p class="price">55,00 $CA ・ 1 h 30 min</p>
+            </div>
+            <div class="service-card">
+                <h3>Coiffure bal</h3>
+                <p class="price">30,00 $CA ・ 1 h 30 min</p>
+            </div>
+            <div class="service-card">
+                <h3>Masque Lavabos</h3>
+                <p class="price">5,00 $CA ・ 10 min</p>
+            </div>
+            <div class="service-card">
+                <h3>Coupe femme cheveux Long, lavé, placé</h3>
+                <p class="price">45,00 $CA ・ 2 h</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="Horaires" class="services-section">
+        <h2 class="section-title">Horaires</h2>
+        <div class="cards-container">
+            <div class="service-card">
+                <h3>Lundi - Mercredi</h3>
+                <p class="price">9h à 17h</p>
+            </div>
+            <div class="service-card">
+                <h3>Jeudi - Vendredi</h3>
+                <p class="price">9h à 19h</p>
+            </div>
+            <div class="service-card">
+                <h3>Samedi</h3>
+                <p class="price">10h à 16h</p>
+            </div>
+            <div class="service-card">
+                <h3>Dimanche</h3>
+                <p class="price">Fermé</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="Réservation" class="services-section">
+        <h2 class="section-title">Réserver un rendez-vous</h2>
+        <div style="text-align: center;">
+            <p>Réservez facilement en ligne via notre plateforme de réservation.</p>
+            <a href="https://squareup.com/ca/fr" target="_blank">
+                <button class="button reservation">Réserver maintenant</button>
+            </a>
+        </div>
+    </section>
+
+    <section id="Contact" class="services-section">
+        <h2 class="section-title">Contact</h2>
+        <form
+            style="max-width: 500px; margin: auto; display: flex; flex-direction: column; gap: 20px"
+        >
+            <input type="text" placeholder="Votre nom" required />
+            <input type="email" placeholder="Votre email" required />
+            <textarea placeholder="Votre message" rows="4" required></textarea>
+            <button class="button" type="submit">Envoyer</button>
+        </form>
+    </section>
+
+    <footer style="text-align: center; padding: 20px; background: #01257d; color: white">
+        <p>&copy; 2025 MandySalon – Tous droits réservés</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
